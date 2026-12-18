@@ -1,0 +1,28 @@
+# One line per Raspberry Pi (up to 18 here; more also works). Lines starting with # are ignored.
+# Pis that are on the network but NOT listed here are still used: they get their IP as name.
+#
+# host:      hostname or IP the laptop uses for ssh (RasPi1, RasPi1.local or 192.168.0.101).
+#            Only this column is required.
+# user:      login user on the Pi                       (empty = pi)
+# rat:       animal ID used in the file names           (empty = the host)
+# usb_path:  mount point of the USB stick, or auto      (empty = auto: the one stick under /media/)
+# rotation:  0, or 180 if the camera is mounted upside down (empty = 0)
+host,user,rat,usb_path,rotation
+RasPi1,pi,R01,auto,0
+RasPi2,pi,R02,auto,0
+RasPi3,pi,R03,auto,0
+RasPi4,pi,R04,auto,0
+RasPi5,pi,R05,auto,0
+RasPi6,pi,R06,auto,0
+RasPi7,pi,R07,auto,0
+RasPi8,pi,R08,auto,0
+RasPi9,pi,R09,auto,0
+RasPi10,pi,R10,auto,0
+RasPi11,pi,R11,auto,0
+RasPi12,pi,R12,auto,0
+RasPi13,pi,R13,auto,0
+RasPi14,pi,R14,auto,0
+RasPi15,pi,R15,auto,0
+RasPi16,pi,R16,auto,0
+RasPi17,pi,R17,auto,0
+RasPi18,pi,R18,auto,0

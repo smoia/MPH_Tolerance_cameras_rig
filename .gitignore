@@ -1,0 +1,6 @@
+# Recordings, logs and tables written by rig.py
+data/
+
+# Python
+__pycache__/
+*.pyc
